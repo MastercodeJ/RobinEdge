@@ -1,0 +1,22 @@
+[package]
+name = "robinpump-scanner"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "robinpump-scanner"
+path = "src/main.rs"
+
+[dependencies]
+robinpump-types = { path = "../../libs/robinpump-types" }
+event-monitor = { path = "../../libs/event-monitor" }
+risk-engine = { path = "../../libs/risk-engine" }
+db = { path = "../../libs/db" }
+tokio = { workspace = true }
+serde = { workspace = true }
+ethers = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+figment = { workspace = true }
+clap = { workspace = true }

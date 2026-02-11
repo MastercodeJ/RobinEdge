@@ -1,0 +1,16 @@
+[package]
+name = "strategy"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+robinpump-types = { path = "../robinpump-types" }
+risk-engine = { path = "../risk-engine" }
+tokio = { workspace = true }
+serde = { workspace = true }
+ethers = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+async-trait = { workspace = true }
+dashmap = { workspace = true }
+chrono = { workspace = true }
